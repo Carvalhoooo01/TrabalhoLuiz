@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G.G.H.L - jogos</title>
+  <link rel="stylesheet" href="jogos.css" />
+</head>
+<body>
+
+  <header>
+    <h1>G.G.H.L</h1>
+    <nav>
+      <a href="../home/index.html">Início</a>
+      <a href="../jogos/jogos.html" class="ativo">Jogos</a>
+      <a href="../contato/contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <!-- BUSCA -->
+  <section class="busca">
+    <input type="text" id="campoBusca" placeholder="Buscar jogo..." />
+  </section>
+
+  <!-- CATEGORIAS -->
+  <section class="categorias">
+    <button class="btn-categoria ativo" data-categoria="todos">Todos</button>
+    <button class="btn-categoria" data-categoria="acao">Ação</button>
+    <button class="btn-categoria" data-categoria="aventura">Aventura</button>
+    <button class="btn-categoria" data-categoria="corrida">Corrida</button>
+  </section>
+
+  <!-- LISTA DE JOGOS -->
+  <main>
+    <div id="listaJogos"></div>
+    <p id="mensagemVazia" style="display:none;">Nenhum jogo encontrado.</p>
+  </main>
+
+
+  <script src="jogos.js"></script>
+</body>
+</html>

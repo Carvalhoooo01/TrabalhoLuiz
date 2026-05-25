@@ -1,0 +1,189 @@
+/* ===========================
+   RESET E GERAL
+   =========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #050510;
+  color: white;
+}
+
+/* ===========================
+   CABEÇALHO
+   =========================== */
+header {
+  background-color: #0a0a1a;
+  padding: 18px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #ff4500;
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  font-size: 22px;
+  color: #ff4500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+nav a {
+  color: #888;
+  text-decoration: none;
+  margin-left: 16px;
+  font-size: 13px;
+  padding: 7px 16px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 1px solid transparent;
+}
+
+nav a:hover {
+  color: white;
+  border-color: #ff4500;
+}
+
+nav a.ativo {
+  background-color: #ff4500;
+  color: white;
+  border-color: #ff4500;
+}
+
+/* ===========================
+   BANNER
+   =========================== */
+.banner {
+  text-align: center;
+  padding: 80px 32px;
+  background: linear-gradient(180deg, #0a0a1a 0%, #050510 100%);
+  border-bottom: 1px solid #1a1a2e;
+  margin-bottom: 48px;
+}
+
+.banner h2 {
+  font-size: 40px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: white;
+  margin-bottom: 14px;
+}
+
+.banner h2 span {
+  color: #ff4500;
+}
+
+.banner p {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 32px;
+  letter-spacing: 1px;
+}
+
+.btn-banner {
+  display: inline-block;
+  padding: 14px 36px;
+  background-color: #ff4500;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.btn-banner:hover {
+  background-color: #cc3700;
+}
+
+/* ===========================
+   DESTAQUES
+   =========================== */
+.destaques {
+  padding: 0 32px 48px;
+}
+
+.destaques h2 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #555;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #111;
+}
+
+.grade-destaques {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* ===========================
+   CARDS
+   =========================== */
+.card-destaque {
+  background-color: #0a0a1a;
+  border-radius: 6px;
+  border: 1px solid #111122;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.card-destaque:hover {
+  transform: translateY(-4px);
+  border-color: #ff4500;
+}
+
+.card-capa {
+  height: 180px;
+  background-color: #111;
+  overflow: hidden;
+}
+
+.card-capa img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.85);
+  transition: filter 0.3s;
+}
+
+.card-destaque:hover .card-capa img {
+  filter: brightness(1);
+}
+
+.card-info {
+  padding: 14px;
+  border-top: 1px solid #111122;
+}
+
+.card-info h3 {
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+  color: #ddd;
+}
+
+.card-info span {
+  font-size: 11px;
+  color: #444;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card-info p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ff4500;
+  font-weight: bold;
+}
+

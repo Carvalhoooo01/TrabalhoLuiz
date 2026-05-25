@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G.G.H.L - Contato</title>
+  <link rel="stylesheet" href="contato.css" />
+</head>
+<body>
+
+  <header>
+    <h1>G.G.H.L.</h1>
+    <nav>
+      <a href="../home/index.html">Início</a>
+      <a href="../jogos/jogos.html">Jogos</a>
+      <a href="../contato/contato.html" class="ativo">Contato</a>
+    </nav>
+  </header>
+
+  <main class="pagina-contato">
+
+    <h2>Fale Conosco</h2>
+    <p class="subtitulo">Tem alguma dúvida ou sugestão? Manda mensagem pra gente!</p>
+
+    <form id="formContato">
+
+      <div class="campo">
+        <label for="nome">Seu nome</label>
+        <input type="text" id="nome" placeholder="Ex: João Silva" />
+      </div>
+
+      <div class="campo">
+        <label for="email">Seu e-mail</label>
+        <input type="email" id="email" placeholder="Ex: joao@email.com" />
+      </div>
+
+      <div class="campo">
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+      </div>
+
+      <button type="button" id="btnEnviar">Enviar mensagem</button>
+
+    </form>
+
+    <div id="sucesso" style="display:none;">
+      <p>✅ Mensagem enviada! Obrigado pelo contato.</p>
+    </div>
+
+  </main>
+
+  <script src="ctt.js"></script>
+</body>
+</html>
