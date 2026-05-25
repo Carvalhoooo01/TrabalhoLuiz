@@ -9,7 +9,7 @@ btnEnviar.addEventListener("click", function() {
   const email    = document.getElementById("email").value;
   const mensagem = document.getElementById("mensagem").value;
 
-  //verificação dos campo nome, email e msg
+  //verificação dos campos nome, email e msg
   if (nome === "" || email === "" || mensagem === "") {
     alert("Por favor, preencha todos os campos!");
     return;
@@ -25,3 +25,19 @@ btnEnviar.addEventListener("click", function() {
   document.getElementById("formContato").style.display = "none";
   document.getElementById("sucesso").style.display     = "block";
 });
+
+function atualizarContadorContato() {
+  const carrinho = JSON.parse(localStorage.getItem("carrinho")) || [];
+  const contador = document.getElementById("contadorCarrinho");
+  if (contador) {
+    contador.textContent = carrinho.length;
+    if (carrinho.length > 0) {
+      contador.style.display = "inline";
+    } else {
+      contador.style.display = "none";
+    }
+  }
+}
+
+// Inicializa o contador no Contato
+atualizarContadorContato();

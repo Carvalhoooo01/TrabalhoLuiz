@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G.G.H.L - Carrinho</title>
+  <link rel="stylesheet" href="carrinho.css" />
+</head>
+<body>
+
+  <header>
+    <h1>G.G.H.L.</h1>
+    <nav>
+      <a href="../home/index.html">Início</a>
+      <a href="../jogos/jogos.html">Jogos</a>
+      <a href="../carrinho/carrinho.html" class="ativo">🛒 Carrinho <span id="contadorCarrinho" style="display:none;">0</span></a>
+      <a href="../contato/contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main class="pagina-carrinho">
+
+    <h2>Seu Carrinho</h2>
+
+    <div id="listaCarrinho"></div>
+
+    <div id="carrinhoVazio" style="display:none;">
+      <p>Seu carrinho está vazio.</p>
+      <a href="../jogos/jogos.html" class="btn-voltar">Ver jogos</a>
+    </div>
+
+    <div id="rodapeCarrinho" style="display:none;">
+      <div class="total">
+        <span>Total:</span>
+        <strong id="totalPreco">R$ 0,00</strong>
+      </div>
+      <button id="btnLimpar">Limpar carrinho</button>
+      <button id="btnFinalizar">Finalizar compra</button>
+    </div>
+
+    <div id="compraFinalizada" style="display:none;">
+      <p>✅ Compra finalizada! Obrigado!</p>
+      <a href="../jogos/jogos.html" class="btn-voltar">Continuar comprando</a>
+    </div>
+
+  </main>
+
+  <script src="carrinho.js"></script>
+</body>
+</html>

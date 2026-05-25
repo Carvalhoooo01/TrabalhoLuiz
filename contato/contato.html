@@ -13,6 +13,7 @@
     <nav>
       <a href="../home/index.html">Início</a>
       <a href="../jogos/jogos.html">Jogos</a>
+      <a href="../carrinho/carrinho.html">🛒 Carrinho <span id="contadorCarrinho" style="display:none;">0</span></a>
       <a href="../contato/contato.html" class="ativo">Contato</a>
     </nav>
   </header>
@@ -20,7 +21,7 @@
   <main class="pagina-contato">
 
     <h2>Fale Conosco</h2>
-    <p class="subtitulo">Tem alguma dúvida ou sugestão? Manda mensagem pra gente!</p>
+    <p class=\"subtitulo\">Tem alguma dúvida ou sugestão? Manda mensagem pra gente!</p>
 
     <form id="formContato">
 
@@ -35,19 +36,20 @@
       </div>
 
       <div class="campo">
-        <label for="mensagem">Mensagem</label>
-        <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+        <label for="mensagem">Sua mensagem</label>
+        <textarea id="mensagem" rows="5" placeholder="Digite aqui o que você precisa..."></textarea>
       </div>
 
       <button type="button" id="btnEnviar">Enviar mensagem</button>
 
     </form>
 
-    <div id="sucesso" style="display:none;">
-      <p>✅ Mensagem enviada! Obrigado pelo contato.</p>
+    <div id="sucesso" style="display: none;">
+      <p>🎉 Mensagem enviada com sucesso! Entraremos em contato em breve.</p>
     </div>
 
   </main>
+
 
   <script src="ctt.js"></script>
 </body>

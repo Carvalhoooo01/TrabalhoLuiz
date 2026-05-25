@@ -200,7 +200,7 @@ main {
 /* ===========================
    MENSAGEM VAZIA
    =========================== */
-#mensagemVazia {
+.mensagemVazia {
   text-align: center;
   color: #333;
   font-size: 14px;
@@ -209,3 +209,86 @@ main {
   text-transform: uppercase;
 }
 
+/* ===========================
+   RODAPÉ
+   =========================== */
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #222;
+  font-size: 12px;
+  letter-spacing: 1px;
+  border-top: 1px solid #0a0a1a;
+  margin-top: 40px;
+}
+
+/* ===========================
+   FILTROS (categoria + ordenar)
+   =========================== */
+.categorias {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 32px;
+  border-bottom: 1px solid #0f0f1f;
+  margin-bottom: 32px;
+}
+
+.filtros-esquerda {
+  display: flex;
+  gap: 8px;
+}
+
+.filtros-direita select {
+  padding: 8px 16px;
+  background-color: #0a0a1a;
+  border: 1px solid #1a1a2e;
+  border-radius: 4px;
+  color: #888;
+  font-size: 12px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.filtros-direita select:focus {
+  outline: none;
+  border-color: #ff4500;
+  color: white;
+}
+
+/* ===========================
+   BOTÃO ADICIONAR AO CARRINHO
+   =========================== */
+.btn-adicionar {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px;
+  background-color: transparent;
+  border: 1px solid #ff4500;
+  border-radius: 4px;
+  color: #ff4500;
+  font-size: 11px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.2s;
+}
+
+.btn-adicionar:hover {
+  background-color: #ff4500;
+  color: white;
+}
+
+/* ===========================
+   CONTADOR DO CARRINHO NO HEADER
+   =========================== */
+.contadorCarrinho {
+  background-color: #ff4500;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 10px;
+  margin-left: 4px;
+}
