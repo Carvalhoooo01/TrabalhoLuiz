@@ -9,143 +9,165 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #050510;
-  color: white;
+  background-color: #030308; /* Preto ultra escuro */
+  color: #e2e8f0;
 }
 
 /* ===========================
-   CABEÇALHO
+   CABEÇALHO ALINHADO
    =========================== */
 header {
-  background-color: #0a0a1a;
+  background-color: #080810;
   padding: 18px 32px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 2px solid #ff4500;
+  border-bottom: 1px solid #1e1e2f;
   position: sticky;
   top: 0;
+  z-index: 1000;
 }
 
 header h1 {
   font-size: 22px;
-  color: #ff4500;
+  color: #ffffff;
   letter-spacing: 3px;
   text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
 }
 
 nav a {
-  color: #888;
+  color: #718096;
   text-decoration: none;
-  margin-left: 16px;
   font-size: 13px;
-  padding: 7px 16px;
+  padding: 7px 14px;
   border-radius: 4px;
   text-transform: uppercase;
   letter-spacing: 1px;
   border: 1px solid transparent;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  transition: all 0.2s ease;
 }
 
 nav a:hover {
-  color: white;
-  border-color: #ff4500;
+  color: #ffffff;
+  border-color: #4a5568;
 }
 
 nav a.ativo {
-  background-color: #ff4500;
-  color: white;
-  border-color: #ff4500;
+  background-color: #1a202c;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+#contadorCarrinho {
+  background-color: #ffffff;
+  color: #030308;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 10px;
+  margin-left: 6px;
+  display: inline-block;
 }
 
 /* ===========================
-   BANNER
+   BANNER (DARK HERO)
    =========================== */
 .banner {
   text-align: center;
-  padding: 80px 32px;
-  background: linear-gradient(180deg, #0a0a1a 0%, #050510 100%);
-  border-bottom: 1px solid #1a1a2e;
-  margin-bottom: 48px;
+  padding: 80px 20px;
+  background-color: #080810;
+  border-bottom: 1px solid #1e1e2f;
 }
 
 .banner h2 {
-  font-size: 40px;
+  font-size: 28px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: white;
-  margin-bottom: 14px;
-}
-
-.banner h2 span {
-  color: #ff4500;
+  margin-bottom: 12px;
+  color: #ffffff;
 }
 
 .banner p {
-  color: #555;
-  font-size: 15px;
+  color: #718096;
+  font-size: 14px;
   margin-bottom: 32px;
   letter-spacing: 1px;
 }
 
 .btn-banner {
   display: inline-block;
-  padding: 14px 36px;
-  background-color: #ff4500;
-  color: white;
+  padding: 13px 28px;
+  background-color: #ffffff;
+  color: #030308;
   text-decoration: none;
   border-radius: 4px;
-  font-size: 13px;
+  font-size: 12px;
+  font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 2px;
+  transition: background-color 0.2s ease;
 }
 
 .btn-banner:hover {
-  background-color: #cc3700;
+  background-color: #e2e8f0;
 }
 
 /* ===========================
    DESTAQUES
    =========================== */
 .destaques {
-  padding: 0 32px 48px;
+  max-width: 1000px;
+  margin: 48px auto 0;
+  padding: 0 32px;
 }
 
 .destaques h2 {
   font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 3px;
-  color: #555;
-  margin-bottom: 20px;
+  color: #718096;
+  margin-bottom: 24px;
   padding-bottom: 12px;
-  border-bottom: 1px solid #111;
+  border-bottom: 1px solid #1e1e2f;
 }
 
 .grade-destaques {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 16px;
 }
 
 /* ===========================
-   CARDS
+   CARDS DESTAQUE
    =========================== */
 .card-destaque {
-  background-color: #0a0a1a;
+  background-color: #080810;
   border-radius: 6px;
-  border: 1px solid #111122;
+  border: 1px solid #1e1e2f;
   overflow: hidden;
   cursor: pointer;
-  transition: border-color 0.2s, transform 0.2s;
+  transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
 .card-destaque:hover {
   transform: translateY(-4px);
-  border-color: #ff4500;
+  border-color: #4a5568;
 }
 
 .card-capa {
-  height: 180px;
-  background-color: #111;
+  height: 160px;
+  background-color: #030308;
   overflow: hidden;
 }
 
@@ -153,8 +175,8 @@ nav a.ativo {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(0.85);
-  transition: filter 0.3s;
+  filter: brightness(0.7);
+  transition: filter 0.3s ease;
 }
 
 .card-destaque:hover .card-capa img {
@@ -163,27 +185,39 @@ nav a.ativo {
 
 .card-info {
   padding: 14px;
-  border-top: 1px solid #111122;
 }
 
 .card-info h3 {
   font-size: 12px;
   letter-spacing: 1px;
-  margin-bottom: 6px;
-  color: #ddd;
+  margin-bottom: 5px;
+  color: #ffffff;
+  text-transform: uppercase;
 }
 
 .card-info span {
   font-size: 11px;
-  color: #444;
+  color: #718096;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
 
 .card-info p {
-  margin-top: 10px;
+  margin-top: 12px;
   font-size: 14px;
-  color: #ff4500;
+  color: #ffffff;
   font-weight: bold;
 }
 
+/* ===========================
+   RODAPÉ
+   =========================== */
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #4a5568;
+  font-size: 12px;
+  letter-spacing: 1px;
+  border-top: 1px solid #080810;
+  margin-top: 60px;
+}

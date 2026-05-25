@@ -1,3 +1,6 @@
+/* ===========================
+   RESET E GERAL
+   =========================== */
 * {
   margin: 0;
   padding: 0;
@@ -6,51 +9,81 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #050510;
-  color: white;
+  background-color: #030308; /* Preto ultra escuro */
+  color: #e2e8f0; /* Texto claro confortável */
 }
 
+/* ===========================
+   CABEÇALHO REFORÇADO E ALINHADO
+   =========================== */
 header {
-  background-color: #0a0a1a;
+  background-color: #080810;
   padding: 18px 32px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 2px solid #ff4500;
+  border-bottom: 1px solid #1e1e2f; /* Borda escura sutil */
   position: sticky;
   top: 0;
+  z-index: 1000;
 }
 
 header h1 {
   font-size: 22px;
-  color: #ff4500;
+  color: #ffffff; /* Título em branco puro */
   letter-spacing: 3px;
   text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap; /* Impede a quebra de linha dos links */
 }
 
 nav a {
-  color: #888;
+  color: #718096; /* Cinza apagado para links inativos */
   text-decoration: none;
-  margin-left: 16px;
   font-size: 13px;
-  padding: 7px 16px;
+  padding: 7px 14px;
   border-radius: 4px;
   text-transform: uppercase;
   letter-spacing: 1px;
   border: 1px solid transparent;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  transition: all 0.2s ease;
 }
 
 nav a:hover {
-  color: white;
-  border-color: #ff4500;
+  color: #ffffff;
+  border-color: #4a5568; /* Borda cinza ao passar o rato */
 }
 
 nav a.ativo {
-  background-color: #ff4500;
-  color: white;
-  border-color: #ff4500;
+  background-color: #1a202c; /* Fundo cinza escuro no link ativo */
+  color: #ffffff;
+  border-color: #ffffff; /* Borda branca de destaque */
 }
 
+/* Contador do Carrinho */
+#contadorCarrinho {
+  background-color: #ffffff;
+  color: #030308;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 10px;
+  margin-left: 6px;
+  display: inline-block;
+}
+
+/* ===========================
+   PÁGINA DE CONTATO (DARK)
+   =========================== */
 .pagina-contato {
   max-width: 480px;
   margin: 60px auto;
@@ -62,17 +95,19 @@ nav a.ativo {
   letter-spacing: 3px;
   text-transform: uppercase;
   margin-bottom: 8px;
+  color: #ffffff;
 }
 
 .subtitulo {
-  color: #444;
+  color: #718096;
   margin-bottom: 36px;
   font-size: 13px;
   letter-spacing: 1px;
-  border-bottom: 1px solid #0f0f1f;
+  border-bottom: 1px solid #1e1e2f;
   padding-bottom: 20px;
 }
 
+/* Formulário e Inputs */
 .campo {
   margin-bottom: 22px;
 }
@@ -81,7 +116,7 @@ nav a.ativo {
   display: block;
   margin-bottom: 7px;
   font-size: 11px;
-  color: #555;
+  color: #a0aec0;
   text-transform: uppercase;
   letter-spacing: 2px;
 }
@@ -90,48 +125,69 @@ nav a.ativo {
 .campo textarea {
   width: 100%;
   padding: 13px 14px;
-  background-color: #0a0a1a;
-  border: 1px solid #1a1a2e;
+  background-color: #0d0d18; /* Inputs levemente mais claros que o fundo */
+  border: 1px solid #1e1e2f;
   border-radius: 4px;
-  color: white;
+  color: #ffffff;
   font-size: 14px;
-  font-family: Arial, sans-serif;
+  transition: border-color 0.2s ease;
 }
 
 .campo input::placeholder,
 .campo textarea::placeholder {
-  color: #2a2a3a;
+  color: #4a5568;
 }
 
 .campo input:focus,
 .campo textarea:focus {
   outline: none;
-  border-color: #ff4500;
+  border-color: #ffffff; /* Borda acende em branco no clique */
 }
 
+/* Botão de Enviar */
 #btnEnviar {
   width: 100%;
   padding: 14px;
-  background-color: #ff4500;
-  color: white;
+  background-color: #ffffff; /* Botão principal branco sólido */
   border: none;
   border-radius: 4px;
-  font-size: 12px;
+  color: #030308; /* Texto escuro dentro do botão */
+  font-size: 13px;
+  font-weight: bold;
   cursor: pointer;
   text-transform: uppercase;
-  letter-spacing: 3px;
-  margin-top: 8px;
+  letter-spacing: 2px;
+  transition: background-color 0.2s ease;
 }
 
 #btnEnviar:hover {
-  background-color: #cc3700;
+  background-color: #e2e8f0; /* Cinza bem clarinho no hover */
 }
 
+/* Mensagem de Sucesso */
 #sucesso {
   text-align: center;
-  margin-top: 40px;
+  padding: 40px 20px;
+  background-color: #0d0d18;
+  border: 1px solid #1e1e2f;
+  border-radius: 6px;
+}
+
+#sucesso p {
+  color: #48bb78; /* Verde para sucesso */
   font-size: 14px;
-  color: #10b981;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ===========================
+   RODAPÉ
+   =========================== */
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #4a5568;
+  font-size: 12px;
+  letter-spacing: 1px;
+  border-top: 1px solid #0d0d18;
+  margin-top: 40px;
 }

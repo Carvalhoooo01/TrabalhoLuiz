@@ -9,52 +9,76 @@
 
 body {
   font-family: Arial, sans-serif;
-  background-color: #050510;
-  color: white;
+  background-color: #030308; /* Preto ultra escuro */
+  color: #e2e8f0; /* Texto claro confortável */
 }
 
 /* ===========================
-   CABEÇALHO
+   CABEÇALHO REFORÇADO E ALINHADO
    =========================== */
 header {
-  background-color: #0a0a1a;
+  background-color: #080810;
   padding: 18px 32px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 2px solid #ff4500;
+  border-bottom: 1px solid #1e1e2f; /* Linha de divisão escura e sutil */
   position: sticky;
   top: 0;
+  z-index: 1000;
 }
 
 header h1 {
   font-size: 22px;
-  color: #ff4500;
+  color: #ffffff; /* Nome do site em branco limpo */
   letter-spacing: 3px;
   text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap; /* Impede a quebra de linha dos links */
 }
 
 nav a {
-  color: #888;
+  color: #718096; /* Cinza minimalista para itens inativos */
   text-decoration: none;
-  margin-left: 16px;
   font-size: 13px;
-  padding: 7px 16px;
+  padding: 7px 14px;
   border-radius: 4px;
   text-transform: uppercase;
   letter-spacing: 1px;
   border: 1px solid transparent;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  transition: all 0.2s ease;
 }
 
 nav a:hover {
-  color: white;
-  border-color: #ff4500;
+  color: #ffffff;
+  border-color: #4a5568;
 }
 
 nav a.ativo {
-  background-color: #ff4500;
-  color: white;
-  border-color: #ff4500;
+  background-color: #1a202c; /* Fundo cinza escuro para marcar a página atual */
+  color: #ffffff;
+  border-color: #ffffff; /* Borda branca delimitadora */
+}
+
+/* Contador do Carrinho */
+#contadorCarrinho {
+  background-color: #ffffff;
+  color: #030308;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 10px;
+  margin-left: 6px;
+  display: inline-block;
 }
 
 /* ===========================
@@ -72,8 +96,8 @@ nav a.ativo {
   text-transform: uppercase;
   margin-bottom: 28px;
   padding-bottom: 16px;
-  border-bottom: 1px solid #111122;
-  color: #ddd;
+  border-bottom: 1px solid #1e1e2f;
+  color: #ffffff;
 }
 
 /* ===========================
@@ -83,16 +107,16 @@ nav a.ativo {
   display: flex;
   align-items: center;
   gap: 16px;
-  background-color: #0a0a1a;
-  border: 1px solid #111122;
+  background-color: #080810;
+  border: 1px solid #1e1e2f;
   border-radius: 6px;
   padding: 14px;
   margin-bottom: 12px;
-  transition: border-color 0.2s;
+  transition: border-color 0.2s ease;
 }
 
 .item-carrinho:hover {
-  border-color: #ff4500;
+  border-color: #4a5568; /* Realce sutil nas bordas ao passar o mouse */
 }
 
 .item-capa {
@@ -100,7 +124,7 @@ nav a.ativo {
   height: 60px;
   border-radius: 4px;
   overflow: hidden;
-  background-color: #111;
+  background-color: #030308;
   flex-shrink: 0;
 }
 
@@ -115,16 +139,16 @@ nav a.ativo {
 }
 
 .item-info h3 {
-  font-size: 12px;
+  font-size: 13px;
   letter-spacing: 1px;
   text-transform: uppercase;
-  color: #ccc;
+  color: #ffffff;
   margin-bottom: 5px;
 }
 
 .item-info span {
   font-size: 11px;
-  color: #333;
+  color: #718096;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
@@ -139,26 +163,26 @@ nav a.ativo {
 
 .item-preco p {
   font-size: 15px;
-  color: #ff4500;
+  color: #ffffff;
   font-weight: bold;
 }
 
 .btn-remover {
   padding: 5px 12px;
   background-color: transparent;
-  border: 1px solid #2a2a2a;
+  border: 1px solid #1e1e2f;
   border-radius: 4px;
-  color: #555;
+  color: #718096;
   font-size: 11px;
   cursor: pointer;
   text-transform: uppercase;
   letter-spacing: 1px;
-  transition: all 0.2s;
+  transition: all 0.2s ease;
 }
 
 .btn-remover:hover {
-  border-color: #ff4500;
-  color: #ff4500;
+  border-color: #e2e8f0;
+  color: #ffffff;
 }
 
 /* ===========================
@@ -167,7 +191,7 @@ nav a.ativo {
 #rodapeCarrinho {
   margin-top: 24px;
   padding-top: 20px;
-  border-top: 1px solid #111122;
+  border-top: 1px solid #1e1e2f;
   display: flex;
   align-items: center;
   justify-content: flex-end;
@@ -177,14 +201,14 @@ nav a.ativo {
 
 .total {
   margin-right: auto;
-  font-size: 13px;
-  color: #555;
+  font-size: 12px;
+  color: #718096;
   text-transform: uppercase;
   letter-spacing: 2px;
 }
 
 .total strong {
-  color: #ff4500;
+  color: #ffffff;
   font-size: 20px;
   margin-left: 10px;
 }
@@ -192,36 +216,37 @@ nav a.ativo {
 #btnLimpar {
   padding: 11px 22px;
   background-color: transparent;
-  border: 1px solid #2a2a2a;
+  border: 1px solid #1e1e2f;
   border-radius: 4px;
-  color: #555;
+  color: #718096;
   font-size: 12px;
   cursor: pointer;
   text-transform: uppercase;
   letter-spacing: 1px;
-  transition: all 0.2s;
+  transition: all 0.2s ease;
 }
 
 #btnLimpar:hover {
-  border-color: #ff4500;
-  color: #ff4500;
+  border-color: #4a5568;
+  color: #ffffff;
 }
 
 #btnFinalizar {
   padding: 11px 28px;
-  background-color: #ff4500;
+  background-color: #ffffff; /* Destaque principal sólido */
   border: none;
   border-radius: 4px;
-  color: white;
+  color: #030308; /* Letras escuras no botão claro */
   font-size: 12px;
+  font-weight: bold;
   cursor: pointer;
   text-transform: uppercase;
   letter-spacing: 2px;
-  transition: background-color 0.2s;
+  transition: background-color 0.2s ease;
 }
 
 #btnFinalizar:hover {
-  background-color: #cc3700;
+  background-color: #e2e8f0;
 }
 
 /* ===========================
@@ -233,7 +258,7 @@ nav a.ativo {
 }
 
 #carrinhoVazio p {
-  color: #333;
+  color: #718096;
   font-size: 14px;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -243,17 +268,19 @@ nav a.ativo {
 .btn-voltar {
   display: inline-block;
   padding: 12px 28px;
-  background-color: #ff4500;
-  color: white;
+  background-color: #ffffff;
+  color: #030308;
   text-decoration: none;
   border-radius: 4px;
   font-size: 12px;
+  font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 2px;
+  transition: background-color 0.2s ease;
 }
 
 .btn-voltar:hover {
-  background-color: #cc3700;
+  background-color: #e2e8f0;
 }
 
 /* ===========================
@@ -266,21 +293,21 @@ nav a.ativo {
 
 #compraFinalizada p {
   font-size: 16px;
-  color: #10b981;
+  color: #48bb78; /* Verde discreto de sucesso */
   letter-spacing: 2px;
   text-transform: uppercase;
   margin-bottom: 24px;
 }
 
 /* ===========================
-   RODAPÉ
+   RODAPÉ INFERIOR
    =========================== */
 footer {
   text-align: center;
   padding: 24px;
-  color: #222;
+  color: #4a5568;
   font-size: 12px;
   letter-spacing: 1px;
-  border-top: 1px solid #0a0a1a;
+  border-top: 1px solid #080810;
   margin-top: 40px;
 }
